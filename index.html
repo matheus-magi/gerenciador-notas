@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Notas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header><h1>Gerenciador de Notas</h1></header>
+
+    <div id="container">
+
+        <section class="nova-nota">
+            <h2>Adicionar nova Nota</h2>
+            <form>
+                <label for="notaInput">Título da nota:</label>
+                <input type="text" name="nota" id="notaInput" placeholder="Digite o título aqui...">
+                <button type= "submit" id="buttonAdd">Adicionar nota</button>
+            </form>
+        </section>
+
+        <section class="lista-notas">
+            <h2>Lista de Notas</h2>
+            <ul id="listaNotas"></ul>
+        </section>
+
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
